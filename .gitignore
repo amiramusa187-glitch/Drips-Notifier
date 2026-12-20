@@ -1,0 +1,11 @@
+.env
+auth_state.json
+auth_state_*.json
+seen_issues.json
+pending_applications.json
+blocked_issue_checks.json
+runtime_settings.json
+__pycache__/
+*.pyc
+.venv/
+venv/

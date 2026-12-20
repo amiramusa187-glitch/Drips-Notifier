@@ -1,0 +1,3 @@
+auth_state.json
+auth_state_*.json
+.env
